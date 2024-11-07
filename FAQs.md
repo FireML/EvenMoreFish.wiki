@@ -1,7 +1,5 @@
 # FAQs
 
-This page has been set up briefly just before I go on holiday, I'll make it look pretty once I'm back and this page becomes more permanent.
-
 This answers a few questions I recognize are asked pretty frequently on [the discord help server](https://discord.gg/Hb9cj3tNbb):
 
 ## How do I add commands when a fish is caught?
@@ -18,8 +16,12 @@ Rusty Repair Spoon:
 
 ## How do I give a fish / bait to another player?
 
-The `/emf admin fish/bait` commands have attributes that can be used, **-p:** and **-q:**. The format for giving Oheers 4 common Bluefishes would be:
-`/emf admin fish Common Bluefish -p:Oheers -q:4`
+To give a fish to a player, use the following command:
+`/emf admin fish Common Bluefish 4 Oheers`
+
+To give a bait to a player, use the following command:
+`/emf admin bait Shrimp 1 Oheers`
+
 - Note: If using another plugin, you'll want to replace Oheers with the variable used for the player, this varies from plugin to plugin and will look like [playerName], {player}, {playername} etc.
 
 ## How do I change the name of the default fish?
@@ -31,10 +33,11 @@ Blue Shark:
 ```
 Becomes
 ```yml
-Blåhaj: 
+Blahaj: 
 ```
 This is exactly the same for rarities - also make sure to also change the name of the fish & rarities in the baits.yml file.
 - Note: If you're changing the name of the rarities in rarities.yml you'll also need to change their references in fish.yml. These can be seen on column 3 and are shown where they are in the screenshot in [this section](https://github.com/Oheers/EvenMoreFish/wiki/Fish.yml#creating-fish) of fish.yml
+- Note: You should always use english characters for the config keys. To name things in your language, you should use the display name config instead.
 
 ## How do I change how much fish sell for in /emf shop?
 
