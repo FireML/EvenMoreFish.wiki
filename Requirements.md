@@ -17,7 +17,7 @@ This lets you define a list of biomes the fish will only appear in, allowing you
 
 ![A config example of using the biome requirement.](https://media.discordapp.net/attachments/723194663519125618/996730507872194640/unknown.png)
 
-:information_source: Want to create groups and reuse them? Try biome sets.
+- Note: To create groups and reuse them, try Biome Sets (explained below this section).
 
 #### Biome Sets
 ```yaml
@@ -59,7 +59,7 @@ This lets you restrict fish to certain moon phases, it is recommended to combine
 * `FIRST_QUARTER`
 * `WAXING_GIBBOUS`
 
-![A screenshot showing moon phases in the minecraft fandom wiki.](https://media.discordapp.net/attachments/723194663519125618/1035469989307760710/unknown.png)
+Moon Phases listed on the Minecraft Wiki: https://minecraft.wiki/w/Moon#Phases
 
 </details>
 
