@@ -13,7 +13,7 @@ In the current version of EvenMoreFish (v1.7.3), the competition name doesn't re
 
 <u>`type:`</u>
 
-This is the type of competition you want it to be, if you're not sure what this means there's [a whole wiki page](https://github.com/Oheers/EvenMoreFish/wiki/Competition-Types) about them. Using any of the values specified in that page are allowed (`LARGEST_FISH`, `MOST_FISH` or `SPECIFIC_FISH`)
+This is the type of competition you want it to be, if you're not sure what this means there's [a whole wiki page](https://github.com/Oheers/EvenMoreFish/wiki/Competition-Types) about them. Any value listed on that page will be accepted.
 
 <u>`duration:`</u>
 
