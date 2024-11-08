@@ -1,5 +1,5 @@
 ## The file
-This is the file for creating new competitions, if you're using a version below v1.4 and are looking to upgrade, it's important you modify this file to match your competitions set in the config.yml, otherwise the default competition settings will begin, giving potentially undesired results. If you're running the server locally or viewing the files on a panel through FTP/SFTP, you can use a text-editor such as [Notepad++](https://notepad-plus-plus.org/).
+This is the file for creating new competitions. If you're running the server locally or viewing the files on a panel through FTP/SFTP, you can use a text-editor such as [Notepad++](https://notepad-plus-plus.org/).
 
 ## Creating competitions
 You can create (within reason) as many scheduled competitions as you want in your competitions.yml file, by default there's 4 competitions and general settings below. This page contains a highly detailed guide on how to setup the most important feature of the EvenMoreFish plugin - if you need any help, feel free to send a message in #help-chat in [the discord help server](https://discord.gg/Hb9cj3tNbb) for further support.
@@ -9,7 +9,7 @@ You can create (within reason) as many scheduled competitions as you want in you
     competitions:
 This is the main section for adding, modifying or deleting competitions: to create a new competition, write the competition name, followed by a colon. Congratulations, you've made your first competition!
 
-In the current version of EvenMoreFish (v1.4), the competition name doesn't really matter (as long as it's unique to other competition names) as players won't see it. However, we do need to add some settings to allow our new competition to run: any value that's <u>`underlined`</u> is **required** to allow the competition to begin without errors in the console.
+In the current version of EvenMoreFish (v1.7.3), the competition name doesn't really matter (as long as it's unique to other competition names) as players won't see it. However, we do need to add some settings to allow our new competition to run: any value that's <u>`underlined`</u> is **required** to allow the competition to begin without errors in the console.
 
 <u>`type:`</u>
 
@@ -60,7 +60,7 @@ A competition starting at 4am, 12 noon, and 4pm:
 
 ### Miscellaneous
 
-These options are mostly optional, but allow you to customize each competition even more than before the v1.4 release, if you don't have them present, it will just use the values set in the general section. They can also go anywhere in the config for the competition you're making, the same goes for all other values in this wiki.
+These options are mostly optional. If you don't have them present, it will just use the values set in the general section. They can also go anywhere in the config for the competition you're making, the same goes for all other values in this wiki.
 
 `bossbar-colour:`
 
@@ -100,7 +100,7 @@ A competition with a modified bossbar prefix:
 
 `alerts:`
 
-This is also a new feature in v1.4, where all online players will be sent a message of your choosing at times of your choosing, these follow a format that looks like the 24hour format but is not entirely the same, instead using a MM:SS format, where 20:00 would send the message from `time-alert` in messages.yml (line:81 by default) when there are 20 minutes remaining. You can set as many of these as you want at different periods during the competition, and each competition can have individual timings. This can't be put in the general category for all competitions, so you'll need to copy & paste it into every competition you're using. Make sure that you aren't sending alerts to players at times greater than the competition duration i.e. a message at "30:00" wouldn't be suitable for a 10minute long competition.
+This will send all online players a message of your choosing at times of your choosing, these follow a format that looks like the 24hour format but is not entirely the same, instead using a MM:SS format, where 20:00 would send the message from `time-alert` in messages.yml when there are 20 minutes remaining. You can set as many of these as you want at different periods during the competition, and each competition can have individual timings. This can't be put in the general category for all competitions, so you'll need to copy & paste it into every competition you're using. Make sure that you aren't sending alerts to players at times greater than the competition duration i.e. a message at "30:00" wouldn't be suitable for a 10minute long competition.
 
 Times for competition alerts:
 ```yaml
@@ -197,9 +197,9 @@ These are used if your competition doesn't have its own value of these set, for 
 
 <u>`position-colours:`</u>
 
-These are used in the {pos_colour} variable, each string in the list is each position in the leaderboard, you need to set the same number of colours as the number of positions in the leaderboard you've set to show (messages.yml line:67)
+These are used in the {pos_colour} variable, each string in the list is each position in the leaderboard, you need to set the same number of colours as the number of positions in the leaderboard you've set to show.
 
-You can see that this sets the player name and fish number to the colour set in the `position-colours` value. You can modify where the position colour appears by changing the value in (messages.yml, line:63). You might want something different to appear for the LARGEST_FISH competition type and the MOST_FISH/SPECIFIC_FISH competition type, so you should see that you can change the values for both of them.
+You can see that this sets the player name and fish number to the colour set in the `position-colours` value. You can modify where the position colour appears by changing the value in messages.yml. You might want something different to appear for the LARGEST_FISH competition type and the MOST_FISH/SPECIFIC_FISH competition type, so you should see that you can change the values for both of them.
 
 ***
 
