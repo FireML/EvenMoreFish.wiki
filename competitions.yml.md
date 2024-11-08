@@ -7,9 +7,7 @@ You can create (within reason) as many scheduled competitions as you want in you
 ***
 
     competitions:
-This is the main section for adding, modifying or deleting competitions: to create a new competition, write the competition name, followed by a colon. Congratulations, you've made your first competition! It should look like this:
-
-![new competitions made in the competitions.yml file](https://media.discordapp.net/attachments/723194663519125618/883271824715165706/unknown.png)
+This is the main section for adding, modifying or deleting competitions: to create a new competition, write the competition name, followed by a colon. Congratulations, you've made your first competition!
 
 In the current version of EvenMoreFish (v1.4), the competition name doesn't really matter (as long as it's unique to other competition names) as players won't see it. However, we do need to add some settings to allow our new competition to run: any value that's <u>`underlined`</u> is **required** to allow the competition to begin without errors in the console.
 
